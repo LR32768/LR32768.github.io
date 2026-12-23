@@ -8,27 +8,58 @@ redirect_from:
   - /about.html
 ---
 
-This is the homepage of Rui Lu (卢睿) from Tsinghua University. I will be on job market at Oct 2026! Please contact me if you are interested.
+Welcome! I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed** working on multimodal agents, LLM post-training, scalable evaluation, and self-improving loops.
 
 Biography
 ======
-I am a fifth-year Ph.D. student at the Department of Automation at Tsinghua University, advised by [Prof. Gao Huang](http://www.gaohuang.net/). Prior to that, I received my Bachelor's degree from Yao Class, the Institute of Interdisciplinary Information Sciences. I was lucky to be advised by [Yang Yuan](http://people.iiis.tsinghua.edu.cn/~yuanyang/en.html) for my undergraduate thesis. I was also a visiting student at Berkeley BAIR Center in 2019 under the supervision of [Jitendra Malik](https://people.eecs.berkeley.edu/~malik/) and visiting scholar at Princeton University in 2024 supervised by [Mengdi Wang](https://ece.princeton.edu/people/mengdi-wang).
+I received my Ph.D. from the Department of Automation at **Tsinghua University** in 2026 (GPA 4.00/4.00, Rank 1/87), advised by [Prof. Gao Huang](http://www.gaohuang.net/), and my Bachelor's degree from **Yao Class (IIIS), Tsinghua University** in 2021 (undergraduate thesis advised by [Prof. Yang Yuan](http://people.iiis.tsinghua.edu.cn/~yuanyang/en.html)).
 
-Research Interest
+During my studies, I was fortunate to visit **Princeton University** as a Visiting Scholar supervised by [Prof. Mengdi Wang](https://ece.princeton.edu/people/mengdi-wang), **UC Berkeley (BAIR)** as a Visiting Intern supervised by [Prof. Jitendra Malik](https://people.eecs.berkeley.edu/~malik/), and collaborate closely with [Prof. Simon S. Du](https://simonshaoleidu.com/) at the **University of Washington**.
+
+Research Interests
 ======
-My research interests are broadly in Machine Learning, Computer Vision, and Reinforcement Learning. In post-GPT era, I am also interested in developing LLMs to discover new knowledge that can give inspiration and insight to human. The main focus and ultimate goal of my research is to develop a principled theory for understanding deep learning's effectiveness, functionality, and limitations. I am also interested in designing better and faster learning algorithms/architectures.
+My research connects principled reinforcement/statistical learning theory with frontier LLM post-training and autonomous multimodal agents:
+
+* **LLM Post-Training & Reasoning RL (RLVR)**: Reasoning capability boundaries vs. distribution sharpening, token-level credit assignment, reward-hacking & post-error confabulation forensics, and exploration beyond base-model priors.
+* **Multimodal & Real-Time Agents**: Containerized tool/MCP sandboxes, long-context state anchoring, test-time compute, and full-duplex speech-vision-language interaction.
+* **Scalable Evaluation & Self-Improving Loops (RSI)**: De-biased evaluation harnesses, vision-grounded & stateful user-simulator judges, automated trajectory mining, and multi-level decontaminated post-training flywheels.
+* **RL & Deep Learning Foundations**: Bootstrapping stability in offline RL, multitask representation learning theory, and mechanistic failure modes in generative modeling.
 
 News
 ======
-* Our paper [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://github.com/LeapLabTHU/limit-of-RLVR) is awarded **<span style="color:red;">Best Paper Runner Up</span>** at NeurIPS 2025 and **<span style="color:red;">Best Paper</span>** on AI4Math workshop at ICML 2025! 
-  
-* Our project [How Far is Video Generation from World Model?](https://phyworld.github.io/) is released and achieves more than 500k views on X(Twitter).
+* **[Oct. 2026]** Completed my Ph.D. at Tsinghua University and joined **ByteDance Seed** as a Research Scientist!
+* **[Sept. 2025]** Two papers accepted to **NeurIPS 2025**: *[Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://limit-of-rlvr.github.io/)* (**<span style="color:#b91c1c;">Best Paper Runner-Up, Oral</span>**; also **<span style="color:#b91c1c;">Best Paper Award</span>** at ICML 2025 AI4Math Workshop) and *[Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning](https://arxiv.org/abs/2506.01939)*!
+* **[May 2025]** *[How Far Is Video Generation from World Model: A Physical Law Perspective](https://phyworld.github.io/)* accepted to **ICML 2025** (500K+ views on X)!
+* **[Jan. 2025]** *[Towards Understanding Text Hallucination of Diffusion Models via Local Generation Bias](https://arxiv.org/abs/2503.03595)* accepted to **ICLR 2025**, and *[Model Surgery: Modulating LLM's Behavior via Simple Parameter Editing](https://aclanthology.org/2025.naacl-long.321/)* accepted to **NAACL 2025**!
+* **[Sept. 2023]** *Understanding, Predicting and Better Resolving Q-Value Divergence in Offline-RL* accepted to **NeurIPS 2023**, and *EfficientTrain* accepted to **ICCV 2023**!
+* **[Sept. 2022]** *Provable General Function Class Representation Learning in Multitask Bandits and MDPs* accepted to **NeurIPS 2022 (<span style="color:#b91c1c;">Spotlight</span>)**!
 
-* Our paper "Efficienttrain: Exploring generalized curriculum learning for training visual backbones" is accepted by ICCV 2023!
+Selected Publications
+======
+* **Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?**  
+  Yang Yue, Zhiqi Chen, **Rui Lu**, Andrew Zhao, Zhaokai Wang, Shiji Song, Gao Huang.  
+  *NeurIPS 2025* (**<span style="color:#b91c1c;">Best Paper Runner-Up, Oral</span>**; **<span style="color:#b91c1c;">Best Paper Award</span>**, ICML 2025 AI4Math Workshop) · [[Paper]](https://arxiv.org/pdf/2504.13837) [[Project]](https://limit-of-rlvr.github.io/) [[Code]](https://github.com/LeapLabTHU/limit-of-RLVR)
+* **Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning**  
+  Shenzhi Wang, Le Yu, Chang Gao, Chujie Zheng, Shixuan Liu, **Rui Lu**, et al.  
+  *NeurIPS 2025* · [[Paper]](https://arxiv.org/pdf/2506.01939)
+* **Towards Understanding Text Hallucination of Diffusion Models via Local Generation Bias**  
+  **Rui Lu\***, Runzhe Wang\*, Kaifeng Lyu, Xitai Jiang, Gao Huang, Mengdi Wang.  
+  *ICLR 2025* · [[Paper]](https://arxiv.org/pdf/2503.03595)
+* **How Far Is Video Generation from World Model: A Physical Law Perspective**  
+  Bingyi Kang, Yang Yue, **Rui Lu**, Zhijie Lin, Yang Zhao, Kaixin Wang, Gao Huang, Jiashi Feng.  
+  *ICML 2025* · [[Paper]](https://arxiv.org/pdf/2411.02385) [[Project]](https://phyworld.github.io/)
+* **Model Surgery: Modulating LLM's Behavior via Simple Parameter Editing**  
+  Huanqian Wang, Yang Yue, **Rui Lu**, Jingxin Shi, Andrew Zhao, Shenzhi Wang, Shiji Song, Gao Huang.  
+  *NAACL 2025* · [[Paper]](https://aclanthology.org/2025.naacl-long.321.pdf)
+* **Understanding, Predicting and Better Resolving Q-Value Divergence in Offline-RL**  
+  Yang Yue\*, **Rui Lu\***, Bingyi Kang, Shiji Song, Gao Huang.  
+  *NeurIPS 2023* · [[Paper]](https://proceedings.neurips.cc/paper_files/paper/2023/file/bd6bb13e78da078d8adcabbe6d9ca737-Paper-Conference.pdf)
+* **Provable General Function Class Representation Learning in Multitask Bandits and MDPs**  
+  **Rui Lu**, Andrew Zhao, Simon S. Du, Gao Huang.  
+  *NeurIPS 2022* (**<span style="color:#b91c1c;">Spotlight</span>**) · [[Paper]](https://proceedings.neurips.cc/paper_files/paper/2022/file/4b121e627d3c5683f312ad168988f3f0-Paper-Conference.pdf) [[Talk]](https://www.youtube.com/watch?v=DezkahA5tdg)
 
-* Our paper "Provable General Function Class Representation Learning in Multitask Bandits and MDPs" is accepted as **<span style="color:red;">Spotlight</span>**
- in NeuRIPS 2022!
+See the full list on the [Publications](/publications/) page.
 
 Contact Me
 ======
-r-lu21 [AT] mails [dot] tsinghua [dot] edu [dot] cn
+lu233rui [AT] gmail [dot] com

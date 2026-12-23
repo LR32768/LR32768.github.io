@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Rui Lu"
 title_separator          : "-"
 name                     : &name "Rui Lu（卢睿）"
-description              : &description "Ph.D. Student at Tsinghua University"
+description              : &description "Research Scientist at ByteDance Seed | Ph.D., Tsinghua University"
 url                      : https://LR32768.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "LR32768.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Rui Lu"
   avatar           : "profile.jpg"
-  bio              : "Ph.D. Student at Tsinghua University"
+  bio              : "Research Scientist at ByteDance Seed"
   location         : "Beijing, China"
   # employer         :
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=upMvIv4AAAAJ&hl=zh-CN"
-  email            : "r-lu21@mails.tsinghua.edu.cn"
+  email            : "lu233rui@gmail.com"
   researchgate     :  "https://www.researchgate.net/profile/Lu-Rui-5"
   uri              :
   bitbucket        :

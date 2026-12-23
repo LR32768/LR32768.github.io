@@ -14,10 +14,15 @@ redirect_from:
 Education
 ======
 * **Ph.D. in Control Science and Engineering**, Department of Automation, Tsinghua University, 2021 -- 2026
-  * Advisor: Prof. Gao Huang · GPA: **4.00 / 4.00**, Rank: **1 / 87**
-  * Ph.D. Research: LLM Post-Training & Reasoning RL (RLVR), Model Capability Evaluation, RL & Deep Learning Theory
+  * Advisor: Prof. Gao Huang
+  * Ph.D. Research: LLM Post-Training & Reasoning RL (RLVR), Capability & Agent Evaluation, Deep Learning & RL Theory
 * **B.E. in Computer Science (Yao Class)**, IIIS, Tsinghua University, 2016 -- 2021
   * GPA: 3.69 / 4.00 (Major GPA: 3.75 / 4.00)
+
+Research Vision & Interests
+======
+* **Frontier Systems & Evaluation Science**: De-biased containerized agent benchmarks, code- and trajectory-level post-training (SFT/RL) diagnostics, scalable oversight, and recursive self-improvement (RSI).
+* **Deep Learning Theory & Fundamental Theory of Intelligence**: Training dynamics, representation & generalization theory, and first-principles mechanistic understanding of reasoning, world modeling, and decision-making.
 
 Industry & Research Experience
 ======

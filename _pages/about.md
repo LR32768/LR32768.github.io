@@ -8,13 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed**, where my work focuses on **LLM & Agent Evaluation** and **Post-Training Diagnosis**.
+I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed**. My work sits at the intersection of **frontier LLM & agent systems** (evaluation science and post-training diagnosis) and a long-term pursuit of **deep learning theory and a fundamental theory of intelligence**.
 
 **CV / Resume**: [[English PDF]](/files/Rui_Lu_Resume_EN.pdf) · [[中文简历 PDF]](/files/Rui_Lu_Resume_ZH.pdf) · [[Google Scholar]](https://scholar.google.com/citations?user=upMvIv4AAAAJ&hl=zh-CN)
 
 Biography
 ======
-I received my Ph.D. from the Department of Automation at **Tsinghua University** in 2026 (GPA 4.00/4.00, Rank 1/87), advised by [Prof. Gao Huang](http://www.gaohuang.net/), and my Bachelor's degree from **Yao Class (IIIS), Tsinghua University** in 2021 (undergraduate thesis advised by [Prof. Yang Yuan](http://people.iiis.tsinghua.edu.cn/~yuanyang/en.html)).
+I received my Ph.D. from the Department of Automation at **Tsinghua University** in 2026, advised by [Prof. Gao Huang](http://www.gaohuang.net/), and my Bachelor's degree from **Yao Class (IIIS), Tsinghua University** in 2021 (undergraduate thesis advised by [Prof. Yang Yuan](http://people.iiis.tsinghua.edu.cn/~yuanyang/en.html)).
 
 During my studies, I was fortunate to visit **Princeton University** as a Visiting Scholar supervised by [Prof. Mengdi Wang](https://ece.princeton.edu/people/mengdi-wang), **UC Berkeley (BAIR)** as a Visiting Intern supervised by [Prof. Jitendra Malik](https://people.eecs.berkeley.edu/~malik/), and collaborate closely with [Prof. Simon S. Du](https://simonshaoleidu.com/) at the **University of Washington**.
 
@@ -29,7 +29,10 @@ My day-to-day research centers on building rigorous **evaluations** for frontier
 
 ### Research Interests
 
-Beyond my current projects, I am broadly interested in **scalable oversight**, **evaluation-driven post-training**, and **recursive self-improvement (RSI)**. In particular, I care about how reliable verifiers, counterfactual environments, and exploration mechanisms can push models beyond distribution sharpening toward genuine capability expansion, alongside a long-standing interest in the **theoretical foundations of reinforcement learning and deep learning**.
+My broader intellectual taste connects **large-scale frontier systems** with **first-principles theory**:
+
+* **Deep Learning Theory & Fundamental Theory of Intelligence**: Beyond LLMs and immediate engineering cycles, I hold an enduring conviction that empirical scaling is not a substitute for understanding, and that we ultimately need a transparent, mathematically grounded theory of intelligence: understanding from first principles how representation, optimization dynamics, generalization, world modeling, and reasoning emerge and where they break.
+* **Scalable Oversight, Evaluation-Driven Post-Training & Self-Improvement (RSI)**: Investigating how high-integrity verifiers, counterfactual environments, and principled exploration mechanisms can move foundation models beyond distribution sharpening toward genuine capability expansion.
 
 News
 ======

@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed** working on multimodal agents, LLM post-training, scalable evaluation, and self-improving loops.
+I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed**, where my work focuses on **LLM & Agent Evaluation** and **Post-Training Diagnosis**.
 
 Biography
 ======
@@ -16,18 +16,18 @@ I received my Ph.D. from the Department of Automation at **Tsinghua University**
 
 During my studies, I was fortunate to visit **Princeton University** as a Visiting Scholar supervised by [Prof. Mengdi Wang](https://ece.princeton.edu/people/mengdi-wang), **UC Berkeley (BAIR)** as a Visiting Intern supervised by [Prof. Jitendra Malik](https://people.eecs.berkeley.edu/~malik/), and collaborate closely with [Prof. Simon S. Du](https://simonshaoleidu.com/) at the **University of Washington**.
 
-Research Interests
+Current Research & Interests
 ======
-My research connects principled reinforcement/statistical learning theory with frontier LLM post-training and autonomous multimodal agents:
+**Current Work** — My day-to-day research centers on building rigorous **evaluations** for frontier models and multimodal/tool-using agents, and using evaluation as a scientific lens to diagnose **post-training (SFT/RL)**:
 
-* **LLM Post-Training & Reasoning RL (RLVR)**: Reasoning capability boundaries vs. distribution sharpening, token-level credit assignment, reward-hacking & post-error confabulation forensics, and exploration beyond base-model priors.
-* **Multimodal & Real-Time Agents**: Containerized tool/MCP sandboxes, long-context state anchoring, test-time compute, and full-duplex speech-vision-language interaction.
-* **Scalable Evaluation & Self-Improving Loops (RSI)**: De-biased evaluation harnesses, vision-grounded & stateful user-simulator judges, automated trajectory mining, and multi-level decontaminated post-training flywheels.
-* **RL & Deep Learning Foundations**: Bootstrapping stability in offline RL, multitask representation learning theory, and mechanistic failure modes in generative modeling.
+* **Evaluation Science for Agents & Foundation Models**: Designing contamination-free, container-sandboxed, and interactive benchmarks; auditing evaluation harnesses and LLM judges at the code and trajectory level to separate genuine model capability from measurement artifacts, shortcut overfitting, and surface-level sycophancy.
+* **LLM Post-Training & RL Diagnosis**: Investigating what post-training actually alters in foundation models—spanning reasoning capability boundaries ($\text{pass}@k$ scaling), token-level entropy and credit assignment in RLVR, reward-hacking forensics, and diagnostic data curation for agentic RL.
+
+**Research Interests** — Beyond my current projects, I am broadly interested in **scalable oversight**, **evaluation-driven post-training**, and **recursive self-improvement (RSI)**—specifically how reliable verifiers, counterfactual environments, and exploration mechanisms can push models beyond distribution sharpening toward genuine capability expansion—as well as the **theoretical foundations of reinforcement learning and deep learning**.
 
 News
 ======
-* **[Oct. 2026]** Completed my Ph.D. at Tsinghua University and joined **ByteDance Seed** as a Research Scientist!
+* **[Oct. 2026]** Completed my Ph.D. at Tsinghua University and joined **ByteDance Seed** as a Research Scientist working on evaluation, multimodal agents, and post-training!
 * **[Sept. 2025]** Two papers accepted to **NeurIPS 2025**: *[Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://limit-of-rlvr.github.io/)* (**<span style="color:#b91c1c;">Best Paper Runner-Up, Oral</span>**; also **<span style="color:#b91c1c;">Best Paper Award</span>** at ICML 2025 AI4Math Workshop) and *[Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning](https://arxiv.org/abs/2506.01939)*!
 * **[May 2025]** *[How Far Is Video Generation from World Model: A Physical Law Perspective](https://phyworld.github.io/)* accepted to **ICML 2025** (500K+ views on X)!
 * **[Jan. 2025]** *[Towards Understanding Text Hallucination of Diffusion Models via Local Generation Bias](https://arxiv.org/abs/2503.03595)* accepted to **ICLR 2025**, and *[Model Surgery: Modulating LLM's Behavior via Simple Parameter Editing](https://aclanthology.org/2025.naacl-long.321/)* accepted to **NAACL 2025**!

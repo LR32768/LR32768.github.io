@@ -13,17 +13,17 @@ Education
 ======
 * **Ph.D. in Control Science and Engineering**, Department of Automation, Tsinghua University, 2021 -- 2026
   * Advisor: Prof. Gao Huang · GPA: **4.00 / 4.00**, Rank: **1 / 87**
-  * Focus: LLM Post-Training & Reasoning RL (RLVR), Multimodal Agents, Scalable Evaluation & Self-Improving Loops (RSI), RL Theory
+  * Ph.D. Research: LLM Post-Training & Reasoning RL (RLVR), Model Capability Evaluation, RL & Deep Learning Theory
 * **B.E. in Computer Science (Yao Class)**, IIIS, Tsinghua University, 2016 -- 2021
   * GPA: 3.69 / 4.00 (Major GPA: 3.75 / 4.00)
 
 Industry & Research Experience
 ======
-* **ByteDance Seed** — *Research Scientist, Multimodal Agents & Post-Training* (Oct. 2026 -- Present)
-  * **Post-Training Forensics & Controlled RL Ablations**: Audited GRMs, SFT mixtures, and sandbox RL verifiers across multi-generation checkpoints and 4,000+ live GPU trajectories to trace post-error tool confabulation; quantified SFT error-loss masking, verifier reward inversions, and token-length advantage dilution in 128-GPU Dual-GAE RL ablations, driving asymmetric abstention rewards, $1/K$ honesty anchors, and counterfactual preference pairs.
-  * **Container-Sandboxed Agent Benchmark & Self-Improving Data Flywheel**: Built an automated mining and sandbox-synthesis pipeline over 250K+ multimodal sessions, delivering a 400+ task unified container-sandboxed full-duplex agent benchmark (with stateful MCP/tools and vision-grounded judges) and a five-way decontaminated post-training suite driving Stage-2 BoN RL.
-  * **Long-Context State Anchoring & Test-Time Compute**: Conducted orthogonal prompt/skill and test-time compute falsification studies on 100K-token multimodal tool contexts; introduced zero-retraining in-situ objective state tags that substantially cut tool/vision errors and distilled counterfactual DPO/RL seeds from frontier-oracle rollouts.
-  * **Full-Duplex Evaluation De-biasing & Stress Testing**: Eliminated systematic evaluation harness distortions and built stateful user-frustration simulators and multi-tier acoustic stress tests (including same-speaker off-target utterances exposing voiceprint shortcuts).
+* **ByteDance Seed** — *Research Scientist, Evaluation, Multimodal Agents & Post-Training* (Oct. 2026 -- Present)
+  * **Container-Sandboxed Agent Evaluation & Leak-Free Data Curation**: Built an automated trajectory-mining and sandbox-reconstruction pipeline over 250K+ multimodal sessions, delivering a 400+ task unified container-sandboxed agent benchmark (with stateful MCP/tools and vision-grounded judges fixing text-only judge inversions) and a five-way decontaminated post-training dataset for Stage-2 sandboxed RL.
+  * **Evaluation Harness De-biasing & Robustness Stress Testing**: Audited live full-duplex evaluation harnesses from source and binaries to eliminate systematic measurement distortions; designed dynamic benchmarks with stateful user-frustration simulators, probabilistic backchannels, and multi-tier acoustic interference (including same-speaker off-target utterances exposing voiceprint shortcuts).
+  * **Post-Training Lineage Forensics & Controlled RL Ablations**: Evaluated 7+ SFT/RL lineage checkpoints across 4,000+ live GPU trajectories and audited GRMs/verifiers to trace post-error tool confabulation; quantified SFT error-loss masking, verifier reward inversions, and token-length advantage dilution in 128-GPU Dual-GAE RL ablations.
+  * **Long-Context Agent Diagnostics & Test-Time Compute Falsification**: Conducted controlled ablations over 100K-token multimodal tool contexts, falsifying untrained test-time micro-thinking while validating zero-retraining in-situ objective state tags and distilling counterfactual DPO/RL seeds from frontier-oracle rollouts.
 * **Princeton University** — *Visiting Scholar* (Apr. 2023 -- Aug. 2024, Advisor: Prof. Mengdi Wang)
   * Mechanistic and theoretical analysis of text hallucination in diffusion models (*ICLR 2025*, Co-First Author).
 * **ByteDance Research** — *Collaborative Researcher* (Jan. 2023 -- Jun. 2023, Mentor: Bingyi Kang)

@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+**Download PDF**: [[English CV]](/files/Rui_Lu_Resume_EN.pdf) · [[中文简历]](/files/Rui_Lu_Resume_ZH.pdf)
+
 Education
 ======
 * **Ph.D. in Control Science and Engineering**, Department of Automation, Tsinghua University, 2021 -- 2026

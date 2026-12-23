@@ -10,6 +10,8 @@ redirect_from:
 
 I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed**, where my work focuses on **LLM & Agent Evaluation** and **Post-Training Diagnosis**.
 
+**CV / Resume**: [[English PDF]](/files/Rui_Lu_Resume_EN.pdf) · [[中文简历 PDF]](/files/Rui_Lu_Resume_ZH.pdf) · [[Google Scholar]](https://scholar.google.com/citations?user=upMvIv4AAAAJ&hl=zh-CN)
+
 Biography
 ======
 I received my Ph.D. from the Department of Automation at **Tsinghua University** in 2026 (GPA 4.00/4.00, Rank 1/87), advised by [Prof. Gao Huang](http://www.gaohuang.net/), and my Bachelor's degree from **Yao Class (IIIS), Tsinghua University** in 2021 (undergraduate thesis advised by [Prof. Yang Yuan](http://people.iiis.tsinghua.edu.cn/~yuanyang/en.html)).

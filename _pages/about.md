@@ -18,12 +18,16 @@ During my studies, I was fortunate to visit **Princeton University** as a Visiti
 
 Current Research & Interests
 ======
-**Current Work** — My day-to-day research centers on building rigorous **evaluations** for frontier models and multimodal/tool-using agents, and using evaluation as a scientific lens to diagnose **post-training (SFT/RL)**:
+### Current Work
+
+My day-to-day research centers on building rigorous **evaluations** for frontier models and multimodal/tool-using agents, and using evaluation as a scientific lens to diagnose **post-training (SFT/RL)**:
 
 * **Evaluation Science for Agents & Foundation Models**: Designing contamination-free, container-sandboxed, and interactive benchmarks; auditing evaluation harnesses and LLM judges at the code and trajectory level to separate genuine model capability from measurement artifacts, shortcut overfitting, and surface-level sycophancy.
-* **LLM Post-Training & RL Diagnosis**: Investigating what post-training actually alters in foundation models—spanning reasoning capability boundaries ($\text{pass}@k$ scaling), token-level entropy and credit assignment in RLVR, reward-hacking forensics, and diagnostic data curation for agentic RL.
+* **LLM Post-Training & RL Diagnosis**: Investigating what post-training actually alters in foundation models, including reasoning capability boundaries ($\text{pass}@k$ scaling), token-level entropy and credit assignment in RLVR, reward-hacking forensics, and diagnostic data curation for agentic RL.
 
-**Research Interests** — Beyond my current projects, I am broadly interested in **scalable oversight**, **evaluation-driven post-training**, and **recursive self-improvement (RSI)**—specifically how reliable verifiers, counterfactual environments, and exploration mechanisms can push models beyond distribution sharpening toward genuine capability expansion—as well as the **theoretical foundations of reinforcement learning and deep learning**.
+### Research Interests
+
+Beyond my current projects, I am broadly interested in **scalable oversight**, **evaluation-driven post-training**, and **recursive self-improvement (RSI)**. In particular, I care about how reliable verifiers, counterfactual environments, and exploration mechanisms can push models beyond distribution sharpening toward genuine capability expansion, alongside a long-standing interest in the **theoretical foundations of reinforcement learning and deep learning**.
 
 News
 ======

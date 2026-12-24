@@ -19,10 +19,10 @@ Education
 * **B.E. in Computer Science (Yao Class)**, IIIS, Tsinghua University, 2016 -- 2021
   * GPA: 3.69 / 4.00 (Major GPA: 3.75 / 4.00)
 
-Research Vision & Interests
+Research Interests
 ======
-* **Frontier Systems & Evaluation Science**: De-biased containerized agent benchmarks, code- and trajectory-level post-training (SFT/RL) diagnostics, scalable oversight, and recursive self-improvement (RSI).
-* **Deep Learning Theory & Fundamental Theory of Intelligence**: Training dynamics, representation & generalization theory, and first-principles mechanistic understanding of reasoning, world modeling, and decision-making.
+* LLM & agent evaluation, post-training (SFT/RL), scalable oversight, and recursive self-improvement (RSI).
+* Deep learning theory and fundamental theory of intelligence.
 
 Industry & Research Experience
 ======

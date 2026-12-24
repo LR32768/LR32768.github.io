@@ -8,31 +8,19 @@ redirect_from:
   - /about.html
 ---
 
-I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed**. My work sits at the intersection of **frontier LLM & agent systems** (evaluation science and post-training diagnosis) and a long-term pursuit of **deep learning theory and a fundamental theory of intelligence**.
+I am **Rui Lu (卢睿)**, a Research Scientist at **ByteDance Seed**.
 
 **CV / Resume**: [[English PDF]](/files/Rui_Lu_Resume_EN.pdf) · [[中文简历 PDF]](/files/Rui_Lu_Resume_ZH.pdf) · [[Google Scholar]](https://scholar.google.com/citations?user=upMvIv4AAAAJ&hl=zh-CN)
 
 Biography
 ======
-I received my Ph.D. from the Department of Automation at **Tsinghua University** in 2026, advised by [Prof. Gao Huang](http://www.gaohuang.net/), and my Bachelor's degree from **Yao Class (IIIS), Tsinghua University** in 2021 (undergraduate thesis advised by [Prof. Yang Yuan](http://people.iiis.tsinghua.edu.cn/~yuanyang/en.html)).
+I received my Ph.D. from the Department of Automation at **Tsinghua University** in 2026, advised by [Prof. Gao Huang](http://www.gaohuang.net/), and my Bachelor's degree from **Yao Class (IIIS), Tsinghua University** in 2021 (undergraduate thesis advised by [Prof. Yang Yuan](http://people.iiis.tsinghua.edu.cn/~yuanyang/en.html)). Previously, I visited **Princeton University** ([Prof. Mengdi Wang](https://ece.princeton.edu/people/mengdi-wang)) and **UC Berkeley BAIR** ([Prof. Jitendra Malik](https://people.eecs.berkeley.edu/~malik/)), and collaborated with [Prof. Simon S. Du](https://simonshaoleidu.com/) at the **University of Washington**.
 
-During my studies, I was fortunate to visit **Princeton University** as a Visiting Scholar supervised by [Prof. Mengdi Wang](https://ece.princeton.edu/people/mengdi-wang), **UC Berkeley (BAIR)** as a Visiting Intern supervised by [Prof. Jitendra Malik](https://people.eecs.berkeley.edu/~malik/), and collaborate closely with [Prof. Simon S. Du](https://simonshaoleidu.com/) at the **University of Washington**.
-
-Current Research & Interests
+Research
 ======
-### Current Work
+**Current Work.** At ByteDance Seed, I focus on **LLM & agent evaluation** and **post-training (SFT/RL) diagnosis**, building reliable sandboxed benchmarks and studying what post-training genuinely changes in model capability versus surface-level behavior.
 
-My day-to-day research centers on building rigorous **evaluations** for frontier models and multimodal/tool-using agents, and using evaluation as a scientific lens to diagnose **post-training (SFT/RL)**:
-
-* **Evaluation Science for Agents & Foundation Models**: Designing contamination-free, container-sandboxed, and interactive benchmarks; auditing evaluation harnesses and LLM judges at the code and trajectory level to separate genuine model capability from measurement artifacts, shortcut overfitting, and surface-level sycophancy.
-* **LLM Post-Training & RL Diagnosis**: Investigating what post-training actually alters in foundation models, including reasoning capability boundaries ($\text{pass}@k$ scaling), token-level entropy and credit assignment in RLVR, reward-hacking forensics, and diagnostic data curation for agentic RL.
-
-### Research Interests
-
-My broader intellectual taste connects **large-scale frontier systems** with **first-principles theory**:
-
-* **Deep Learning Theory & Fundamental Theory of Intelligence**: Beyond LLMs and immediate engineering cycles, I hold an enduring conviction that empirical scaling is not a substitute for understanding, and that we ultimately need a transparent, mathematically grounded theory of intelligence: understanding from first principles how representation, optimization dynamics, generalization, world modeling, and reasoning emerge and where they break.
-* **Scalable Oversight, Evaluation-Driven Post-Training & Self-Improvement (RSI)**: Investigating how high-integrity verifiers, counterfactual environments, and principled exploration mechanisms can move foundation models beyond distribution sharpening toward genuine capability expansion.
+**Research Interests.** Beyond LLMs, I have a lasting interest in **deep learning theory** and the **fundamental theory of intelligence**, alongside **scalable oversight** and **recursive self-improvement (RSI)**. I believe frontier empirical progress ultimately needs to meet a clear, principled understanding of how intelligence works.
 
 News
 ======

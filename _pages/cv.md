@@ -27,9 +27,9 @@ Research Interests
 Industry & Research Experience
 ======
 * **ByteDance Seed**, *Research Scientist (Evaluation, Multimodal Agents & Post-Training)*, Oct. 2026 -- Present
-  * **Sandboxed Agent Evaluation & Harness De-biasing**: Audited live full-duplex evaluation harnesses and LLM judges at the code and trajectory level; built a unified container-sandboxed multimodal agent benchmark with stateful tool/MCP execution, user-state simulation, and acoustic stress tests.
-  * **Eval-Driven Post-Training & RL Diagnosis**: Conducted multi-checkpoint diagnostics and controlled ablations on post-error confabulation, SFT error-loss masking, verifier reward biases, and token-level advantage dilution in agentic RL.
-  * **Long-Context Diagnostics & Leak-Free Data Curation**: Analyzed long-context attention decay and test-time compute overhead in multimodal tool use, and built a multi-level decontamination pipeline for Stage-2 sandboxed RL data.
+  * **Multimodal Agent Evaluation & Sandboxed Benchmarks**: Led evaluation harness de-biasing and containerized benchmark design for real-time multimodal agents; built a trajectory replay/inspection tool and stateful benchmarks covering tool/MCP execution, artifact verification, and multi-turn user simulation.
+  * **Post-Training Attribution & Leak-Free Data Flywheel**: Conducted code- and trajectory-level SFT/RL diagnostics and controlled ablations on reward-label biases and long-horizon advantage dilution, and built a leak-free pipeline turning hard interaction traces into sandboxed RL tasks.
+  * **Agentic RL & Fine-Grained Credit Assignment**: Drove end-to-end containerized Agentic RL for streaming multimodal tool use, designing tool-span credit assignment and balanced reward shaping to improve multi-step task completion and tool efficiency.
 * **Princeton University**, *Visiting Scholar* (Apr. 2023 -- Aug. 2024, Advisor: Prof. Mengdi Wang)
   * Mechanistic and theoretical analysis of text hallucination in diffusion models (*ICLR 2025*, Co-First Author).
 * **ByteDance Research**, *Collaborative Researcher* (Jan. 2023 -- Jun. 2023, Mentor: Bingyi Kang)
